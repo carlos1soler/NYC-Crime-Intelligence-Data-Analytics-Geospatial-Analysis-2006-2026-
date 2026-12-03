@@ -1,0 +1,44 @@
+# Python
+
+**pycache**/
+_.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+_.pyo
+.pytype/
+
+# Virtual environments
+
+.venv/
+venv/
+env/
+
+# Environment variables and machine-specific configuration
+
+.env
+.env.\*
+!.env.example
+local_config.py
+config.local.py
+
+# Jupyter / editor / operating-system files
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Downloaded raw data (large files; keep out of GitHub)
+
+data/raw/
+data/processed/
+data/aggregated/
+
+# Local generated reports (review before deciding what to publish)
+
+reports/
+
+# Temporary / intermediate files
+
+_.tmp
+_.tmp.parquet
